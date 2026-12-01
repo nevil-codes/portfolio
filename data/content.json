@@ -8,33 +8,28 @@
   },
   "sections": {
     "work": {
-      "number": "01",
       "label": "work",
       "title": "Selected projects"
     },
     "stack": {
-      "number": "03",
       "label": "stack",
       "title": "Technologies"
     },
     "about": {
-      "number": "04",
       "label": "about",
       "title": "About",
-      "educationTitle": "Education"
+      "educationTitle": "Education",
+      "languagesTitle": "Languages"
     },
     "certifications": {
-      "number": "05",
       "label": "certifications",
       "title": "Certifications"
     },
     "writing": {
-      "number": "06",
       "label": "writing",
       "title": "Writing"
     },
     "contact": {
-      "number": "07",
       "label": "contact",
       "title": "Let's talk."
     }
@@ -48,9 +43,9 @@
   },
   "resumeUrl": "/resume",
   "hero": {
-    "kicker": "// CS student & data enthusiast",
+    "kicker": "// CS student · software & data",
     "heading": "Nevil Amraniya",
-    "intro": "Computer Science student building with Python, Java and Power BI — data analysis, dashboards, Android apps, personal projects end to end. Currently looking for a Werkstudent role in IT, data, or software development in the Rhine-Ruhr region."
+    "intro": "Computer Science student building tested software and data projects with Python, Java, PHP and Power BI — backend work on team projects, AI-assisted development, dashboards and Android apps. Currently looking for a Werkstudent role in IT, data, or software development in the Rhine-Ruhr region."
   },
   "about": {
     "text": "Computer Science student (B.Sc., FOM Hochschule Essen) focused on data analysis and AI application development. I like turning messy datasets into clear insights and shipping small end-to-end projects — from Android apps to data pipelines."
@@ -61,11 +56,25 @@
   },
   "projects": [
     {
+      "name": "CodingSols",
+      "lang": "PHP / Laravel",
+      "desc": "Community Q&A forum where programmers ask questions and share answers. Team of 3: I led the project and owned the Laravel backend. Every change went through a pull request with peer code review and a CI run of the team's 170+ automated tests.",
+      "meta": "team project · backend lead",
+      "url": "https://github.com/nevil-codes/codingsols"
+    },
+    {
+      "name": "QLess",
+      "lang": "Java / Android",
+      "desc": "Android app to compare prices across stores, reserve items and collect in person. Team of 3: I led the project and built the Firebase backend, including the Firestore and Cloud Storage Security Rules and their automated tests.",
+      "meta": "smart price comparison app",
+      "url": "https://github.com/nevil-codes/qless"
+    },
+    {
       "name": "PDFragen",
       "lang": "Python",
-      "desc": "A RAG (question-answering) system that extracts answers from PDF documents using Ollama and LangChain.",
+      "desc": "Fully local RAG assistant that answers questions about German PDF documents for international students. Hardened against the OWASP Top 10 for LLM Applications in a structured security assessment, with fixes and regression tests merged to main.",
       "url": "https://github.com/nevil-codes/PDFragen",
-      "meta": "local rag pipeline"
+      "meta": "local rag pipeline · completed 08/2026"
     },
     {
       "name": "Delivery KPI Dashboard",
@@ -73,13 +82,6 @@
       "desc": "KPI dashboard on 4 months of my own delivery data, tracking orders per hour against a bonus target, with net pay after deductions and a weekday analysis.",
       "meta": "power bi & dax dashboard",
       "url": "https://github.com/nevil-codes/delivery-kpi-dashboard-powerbi"
-    },
-    {
-      "name": "QLess",
-      "lang": "Java / Android",
-      "desc": "Android app enabling users to compare product prices across stores, reserve items, and collect in person; real-time data sync via Firebase.",
-      "meta": "smart price comparison app",
-      "url": "https://github.com/nevil-codes/qless"
     },
     {
       "name": "EverTrack",
@@ -91,30 +93,29 @@
   ],
   "now": {
     "eyebrow": "// currently",
-    "sectionNumber": "02",
     "sectionLabel": "now",
     "title": "What I'm doing",
     "items": [
       {
-        "title": "Building MLOps skills",
-        "description": "Currently learning Docker, FastAPI, and MLflow — containerizing and serving my existing projects as deployable services.",
+        "title": "Building toward AI engineering",
+        "description": "Following a 10-week plan toward full-stack AI engineering: Python, ML fundamentals and LLM applications, with security woven in. Next up: serving my projects as deployable services.",
         "stack": [
-          "Docker",
+          "Python",
+          "ML fundamentals",
           "FastAPI",
           "MLflow"
         ],
         "link": null
       },
       {
-        "title": "PDFragen",
-        "description": "A RAG question-answering system for German documents, running fully local to avoid API costs.",
+        "title": "earnings-reporting-agent — in progress",
+        "description": "A Snowflake Cortex agent that answers questions about my own delivery-earnings data.",
         "stack": [
-          "LangChain",
-          "ChromaDB",
-          "Ollama",
-          "sentence-transformers"
+          "Snowflake",
+          "Cortex",
+          "SQL"
         ],
-        "link": "https://github.com/nevil-codes/PDFragen"
+        "link": null
       },
       {
         "title": "Job hunting",
@@ -131,7 +132,16 @@
         "Python (pandas, NumPy)",
         "Java (Android)",
         "SQL (PostgreSQL, SQLite)",
-        "DAX"
+        "DAX",
+        "C++ (fundamentals)",
+        "PHP"
+      ]
+    },
+    {
+      "label": "frameworks",
+      "items": [
+        "Laravel",
+        "Android"
       ]
     },
     {
@@ -142,7 +152,11 @@
         "Firebase",
         "Excel",
         "LaTeX",
-        "VS Code"
+        "VS Code",
+        "Power Automate (basic)",
+        "Microsoft 365",
+        "Linux",
+        "macOS"
       ]
     },
     {
@@ -152,13 +166,22 @@
         "Ollama",
         "ChromaDB",
         "Streamlit",
-        "Plotly"
+        "Claude Code (AI-assisted development)",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "label": "engineering practices",
+      "items": [
+        "Automated testing",
+        "Code reviews (pull-request workflow)",
+        "CI (GitHub Actions)",
+        "Docker (basics)"
       ]
     },
     {
       "label": "currently learning",
       "items": [
-        "Docker",
         "FastAPI",
         "MLflow",
         "Cloud fundamentals"
@@ -192,6 +215,17 @@
     }
   ],
   "writing": {
-    "emptyNote": "// nothing here yet — posts coming soon"
-  }
+    "emptyNote": "// nothing here yet — posts coming soon",
+    "posts": []
+  },
+  "languages": [
+    {
+      "name": "English",
+      "level": "fluent"
+    },
+    {
+      "name": "German",
+      "level": "A1, working toward A2"
+    }
+  ]
 }

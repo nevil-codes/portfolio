@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site, social, projects, stack, education, certifications, resume } from "@/lib/content";
+import { site, social, projects, stack, education, languages, certifications, resume } from "@/lib/content";
 import PrintButton from "@/components/PrintButton";
 
 export const metadata = {
@@ -85,6 +85,17 @@ export default function Resume() {
                 {g.label}
               </span>
               <span className="text-neutral-700">{g.items.join(" · ")}</span>
+            </div>
+          ))}
+        </Section>
+
+        <Section title="Languages">
+          {languages.map((l) => (
+            <div key={l.name} className="flex gap-4 mb-2 last:mb-0 text-[14px]">
+              <span className="font-mono text-[12px] text-neutral-500 w-[150px] shrink-0 pt-0.5">
+                {l.name}
+              </span>
+              <span className="text-neutral-700">{l.level}</span>
             </div>
           ))}
         </Section>

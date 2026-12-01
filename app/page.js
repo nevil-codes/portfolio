@@ -7,6 +7,7 @@ import About from "@/components/About";
 import Certifications from "@/components/Certifications";
 import Writing from "@/components/Writing";
 import Footer from "@/components/Footer";
+import { showWriting } from "@/lib/content";
 
 export default function Home() {
   return (
@@ -19,7 +20,7 @@ export default function Home() {
         <Stack />
         <About />
         <Certifications />
-        <Writing />
+        {showWriting && <Writing />}
         <Footer />
       </div>
     </>
