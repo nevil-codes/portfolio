@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { resumeUrl, site } from "@/lib/content";
+import { resumeUrl, site, showWriting } from "@/lib/content";
 
 const links = [
   { href: "#work", label: "Work" },
@@ -10,7 +10,7 @@ const links = [
   { href: "#about", label: "About" },
   { href: "#certifications", label: "Certifications" },
   { href: "#writing", label: "Writing" },
-];
+].filter((l) => l.href !== "#writing" || showWriting);
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
